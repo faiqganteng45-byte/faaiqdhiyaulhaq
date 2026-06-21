@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Pembelajaran Interaktif - Gagigugegokakikukeko</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            background-color: #f0f2f5;
+        }
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #fff;
+            padding: 12px 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+            z-index: 100;
+        }
+        .brand-zone h1 {
+            margin: 0;
+            font-size: 15pt;
+            color: #f1c40f;
+            letter-spacing: 0.5px;
+        }
+        .brand-zone span {
+            font-size: 9.5pt;
+            color: #dcdde1;
+        }
+        .control-zone {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .home-trigger {
+            background-color: rgba(255, 255, 255, 0.15);
+            color: #fff;
+            padding: 8px 16px;
+            border: 1px solid rgba(255,255,255,0.25);
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 10pt;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+        .home-trigger:hover {
+            background-color: #f1c40f;
+            color: #1e3c72;
+            border-color: #f1c40f;
+        }
+        select {
+            padding: 8px 14px;
+            font-size: 10pt;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            background-color: #fff;
+            min-width: 380px;
+            max-width: 500px;
+            cursor: pointer;
+            outline: none;
+            font-weight: 500;
+            color: #2c3e50;
+        }
+        select:focus {
+            border-color: #f1c40f;
+            box-shadow: 0 0 5px rgba(241, 196, 15, 0.5);
+        }
+        optgroup {
+            font-weight: bold;
+            background-color: #f8f9fa;
+            color: #1e3c72;
+        }
+        option {
+            font-weight: normal;
+            color: #333;
+            padding: 4px;
+        }
+        .view-frame-box {
+            flex: 1;
+            width: 100%;
+            height: 100%;
+            border: none;
+            background-color: #fff;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand-zone">
+            <h1>PORTAL STUDI DIGITAL</h1>
+            <span>Gagigugegokakikukeko — Web Hub Interaktif</span>
+        </div>
+        <div class="control-zone">
+            <a href="cover.html" target="mainDisplayFrame" class="home-trigger" onclick="clearDropdownSelection()">🏠 BERANDA</a>
+            <select id="navigatorMenu" onchange="redirectFrame(this.value)">
+                <option value="cover.html" disabled selected>🔍 Pilih pembahasan yang ingin ditampilkan...</option>
+                <optgroup label="📖 KELOMPOK 1: SERI E-BOOK (KESEDIHAN)">
+    <option value="konsep_definisi.html">KONSEP DASAR KESEDIHAN DALAM HADIS → Definisi Kesedihan dalam Perspektif Hadis</option>
+    <option value="konsep_ujian.html">KONSEP DASAR KESEDIHAN DALAM HADIS → Kesedihan sebagai Ujian Kehidupan</option>
+    <option value="konsep_penghapusan.html">KONSEP DASAR KESEDIHAN DALAM HADIS → Kesedihan dan Penghapusan Dosa</option>
+    <option value="ekspresi_respons.html">EKSPRESI KESEDIHAN DALAM HADIS → Respons Nabi terhadap Kesedihan</option>
+    <option value="ekspresi_batasan.html">EKSPRESI KESEDIHAN DALAM HADIS → Batasan dalam Menunjukkan Kesedihan</option>
+    <option value="ekspresi_syariat.html">EKSPRESI KESEDIHAN DALAM HADIS → Kesedihan yang Dibenarkan dan Dilarang</option>
+    <option value="strategi_sabar.html">STRATEGI MENGHADAPI KESEDIHAN → Sabar sebagai Prinsip Utama</option>
+    <option value="strategi_doa.html">STRATEGI MENGHADAPI KESEDIHAN → Doa sebagai Terapi Kesedihan</option>
+    <option value="strategi_tawakal.html">STRATEGI MENGHADAPI KESEDIHAN → Tawakal dan Ketergantungan</option>
+    <option value="hikmah_derajat.html">HIKMAH DAN DAMPAK KESEDIHAN → Kesedihan sebagai Peningkat Derajat</option>
+    <option value="hikmah_psikologis.html">HIKMAH DAN DAMPAK KESEDIHAN → Dampak Psikologis dan Spiritual</option>
+    <option value="hikmah_harapan.html">HIKMAH DAN DAMPAK KESEDIHAN → Kesedihan dan Harapan dalam Islam</option>
+    <option value="daftar_pustaka.html">REFERENSI & PROFIL → Daftar Pustaka</option>
+    <option value="profil_penulis.html">REFERENSI & PROFIL → Profil Penulis</option>
+</optgroup>
+<optgroup label="💻 KELOMPOK 2: REVIEW WEBSITE & APLIKASI">
+    <option value="review_aplikasi.html">Review Aplikasi Ensiklopedi Hadits</option>
+    <option value="review_desktop.html">Review Desktop Hadits Soft</option>
+    <option value="review_website_hadis_id.html">Review Website Hadis.id</option>
+    <option value="review_website_tazkia.html">Review Website Hadis Tazkia</option>
+    <option value="review_website_arina.html">Review Website Hadits Arina</option>
+</optgroup>
+
+            </select>
+        </div>
+    </header>
+
+    <div class="view-frame-box">
+        <iframe name="mainDisplayFrame" id="mainDisplayFrame" src="cover.html"></iframe>
+    </div>
+
+    <script>
+        function redirectFrame(targetUrl) {
+            if (targetUrl) {
+                document.getElementById('mainDisplayFrame').src = targetUrl;
+            }
+        }
+        function clearDropdownSelection() {
+            document.getElementById('navigatorMenu').selectedIndex = 0;
+        }
+    </script>
+
+</body>
+</html>
